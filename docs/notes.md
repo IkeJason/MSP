@@ -1,0 +1,1 @@
+CCS 12.8.1 because the board reportedly isn't listed in v20
